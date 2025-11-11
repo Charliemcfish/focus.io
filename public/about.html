@@ -1,0 +1,1168 @@
+<style>
+    .ct-elementor-default-template .e-con>.e-con-inner {
+    width: 100vw !important;
+}
+
+.e-con>.e-con-inner {
+max-width: 100%;
+}
+.elementor iframe {
+    width: 150% !important;
+}
+iframe {
+    max-width: 300% !important;
+
+}
+
+</style>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Monumental</title>
+    <link href="https://fonts.googleapis.com/css2?family=Belgrano&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- ============================================ -->
+<!-- BLOCK 1: Hero Section with Video Background -->
+<!-- ============================================ -->
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Belgrano', serif;
+    }
+
+    .about-hero-section {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #000;
+        overflow: hidden;
+    }
+
+    .about-hero-video-bg {
+        position: absolute;
+        top: -25%;
+        left: -25%;
+        width: 150%;
+        height: 150%;
+        border: none;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    .about-hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(ellipse at center, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.8) 100%);
+        z-index: 1;
+    }
+
+    .about-hero-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        padding: 100px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .about-hero-badge {
+        display: inline-block;
+        padding: 10px 30px;
+        background: rgba(218,165,32,0.2);
+        color: #daa520;
+        border-radius: 30px;
+        font-size: 0.9rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        margin-bottom: 40px;
+        border: 1px solid #daa520;
+        animation: fadeInDown 1s ease;
+    }
+
+    .about-hero-title {
+        font-family: 'Libre Baskerville', serif;
+        font-size: clamp(4rem, 8vw, 7rem);
+        color: white;
+        margin-bottom: 30px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: -3px;
+        line-height: 1;
+        animation: fadeInUp 1s ease 0.2s both;
+    }
+
+    .about-hero-title span {
+        color: #daa520;
+        display: block;
+        font-size: 0.6em;
+        margin-top: 20px;
+    }
+
+    .about-hero-subtitle {
+        font-size: 1.5rem;
+        color: rgba(255,255,255,0.9);
+        line-height: 1.8;
+        max-width: 900px;
+        margin: 0 auto 50px;
+        animation: fadeInUp 1s ease 0.4s both;
+    }
+
+    .about-hero-stats {
+        display: flex;
+        justify-content: center;
+        gap: 80px;
+        flex-wrap: wrap;
+        margin-top: 80px;
+        animation: fadeInUp 1s ease 0.6s both;
+    }
+
+    .hero-stat {
+        text-align: center;
+    }
+
+    .hero-stat-number {
+        font-family: 'Libre Baskerville', serif;
+        font-size: 4rem;
+        color: #daa520;
+        font-weight: 700;
+        line-height: 1;
+        margin-bottom: 10px;
+    }
+
+    .hero-stat-label {
+        font-size: 1.1rem;
+        color: rgba(255,255,255,0.8);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes fadeInDown {
+        from {
+            opacity: 0;
+            transform: translateY(-30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .about-hero-section {
+            min-height: 80vh;
+        }
+
+        .about-hero-content {
+            padding: 80px 20px;
+        }
+
+        .about-hero-subtitle {
+            font-size: 1.2rem;
+        }
+
+        .about-hero-stats {
+            gap: 50px;
+        }
+
+        .hero-stat-number {
+            font-size: 3rem;
+        }
+    }
+</style>
+
+<section class="about-hero-section">
+    <iframe class="about-hero-video-bg"
+            src="https://player.vimeo.com/video/1134739087?autoplay=1&loop=1&muted=1&background=1"
+            frameborder="0"
+            allow="autoplay; fullscreen">
+    </iframe>
+    <div class="about-hero-overlay"></div>
+    <div class="about-hero-content">
+        <span class="about-hero-badge">Est. 2020</span>
+        <h1 class="about-hero-title">
+            ABOUT
+            <span>MONUMENTAL</span>
+        </h1>
+        <p class="about-hero-subtitle">
+            The private leadership network that supports senior male leaders through the transitions that define careers and lives.
+        </p>
+        <div class="about-hero-stats">
+            <div class="hero-stat">
+                <div class="hero-stat-number">600+</div>
+                <div class="hero-stat-label">Meetings</div>
+            </div>
+            <div class="hero-stat">
+                <div class="hero-stat-number">5</div>
+                <div class="hero-stat-label">Years</div>
+            </div>
+            <div class="hero-stat">
+                <div class="hero-stat-number">Global</div>
+                <div class="hero-stat-label">Network</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- BLOCK 2: Split Screen Quote with Image -->
+<!-- ============================================ -->
+<style>
+    .about-quote-section {
+        position: relative;
+        padding: 0;
+        background: #000;
+        overflow: hidden;
+    }
+
+    .about-quote-wrapper {
+        display: flex;
+        align-items: stretch;
+        min-height: 70vh;
+    }
+
+    .about-quote-image {
+        flex: 1;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .about-quote-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .about-quote-content {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 80px 60px;
+        background: #1D1D1D;
+        position: relative;
+    }
+
+    .about-quote-content::before {
+        content: '"';
+        position: absolute;
+        top: 40px;
+        left: 40px;
+        font-size: 15rem;
+        color: rgba(218,165,32,0.1);
+        font-family: 'Libre Baskerville', serif;
+        line-height: 1;
+    }
+
+    .about-quote-inner {
+        position: relative;
+        z-index: 1;
+    }
+
+    .about-featured-quote {
+        font-family: 'Libre Baskerville', serif;
+        font-size: clamp(1.8rem, 3vw, 2.5rem);
+        color: white;
+        line-height: 1.5;
+        margin-bottom: 30px;
+        font-style: italic;
+    }
+
+    .about-quote-highlight {
+        color: #daa520;
+    }
+
+    .about-quote-author {
+        font-size: 1.2rem;
+        color: #daa520;
+        font-weight: 600;
+        padding-left: 40px;
+        border-left: 3px solid #daa520;
+    }
+
+    @media (max-width: 968px) {
+        .about-quote-wrapper {
+            flex-direction: column;
+        }
+
+        .about-quote-image {
+            min-height: 400px;
+        }
+
+        .about-quote-content {
+            padding: 60px 40px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .about-quote-image {
+            min-height: 300px;
+        }
+
+        .about-quote-content {
+            padding: 50px 30px;
+        }
+
+        .about-quote-content::before {
+            font-size: 10rem;
+            top: 20px;
+            left: 20px;
+        }
+    }
+</style>
+
+<section class="about-quote-section">
+    <div class="about-quote-wrapper">
+        <div class="about-quote-image">
+            <img src="https://monumental.global/wp-content/uploads/2025/10/MR-119-scaled.jpeg" alt="Monumental">
+        </div>
+        <div class="about-quote-content">
+            <div class="about-quote-inner">
+                <p class="about-featured-quote">
+                    Monumental is a <span class="about-quote-highlight">remarkably important and effective platform</span>
+                </p>
+                <p class="about-quote-author">
+                    Freddie Carr<br>
+                    <span style="font-size: 0.9rem; opacity: 0.8; font-weight: 400;">Monumental Ambassador & 6x America's Cup Veteran</span>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- BLOCK 3: Who We Are - Dynamic Layout -->
+<!-- ============================================ -->
+<style>
+    .who-we-are-section {
+        padding: 0;
+        background: #000;
+        position: relative;
+    }
+
+    .who-we-are-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        min-height: 100vh;
+    }
+
+    .who-we-are-visual {
+        position: relative;
+        background: #1D1D1D;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 80px 60px;
+    }
+
+    .who-we-are-visual::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('https://monumental.global/wp-content/uploads/2025/10/MR-53-scaled.jpeg');
+        background-size: cover;
+        background-position: center;
+        opacity: 0.15;
+    }
+
+    .who-we-are-large-text {
+        position: relative;
+        z-index: 1;
+        font-family: 'Libre Baskerville', serif;
+        font-size: clamp(4rem, 8vw, 10rem);
+        color: #daa520;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: -3px;
+        line-height: 0.9;
+        text-align: center;
+    }
+
+    .who-we-are-content-area {
+        padding: 120px 80px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        background: #000;
+    }
+
+    .who-we-are-title {
+        font-family: 'Libre Baskerville', serif;
+        font-size: clamp(2.5rem, 4vw, 3.5rem);
+        color: #daa520;
+        margin-bottom: 40px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: -2px;
+        line-height: 1.1;
+    }
+
+    .who-we-are-content {
+        color: white;
+        font-size: 1.15rem;
+        line-height: 1.9;
+    }
+
+    .who-we-are-content p {
+        margin-bottom: 25px;
+    }
+
+    .who-we-are-highlight {
+        font-size: 1.35rem;
+        color: #daa520;
+        font-weight: 600;
+        margin: 40px 0;
+        padding: 30px;
+        background: rgba(218, 165, 32, 0.05);
+        border-left: 4px solid #daa520;
+    }
+
+    .who-we-are-cta {
+        display: inline-block;
+        margin-top: 40px;
+        padding: 16px 45px;
+        background: #daa520;
+        color: white;
+        text-decoration: none;
+        font-family: 'Libre Baskerville', serif;
+        font-size: 1rem;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        border: 2px solid #daa520;
+        border-radius: 30px;
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+
+    .who-we-are-cta:hover {
+        background: transparent;
+        color: #daa520;
+        transform: translateX(10px);
+    }
+
+    @media (max-width: 1024px) {
+        .who-we-are-wrapper {
+            grid-template-columns: 1fr;
+        }
+
+        .who-we-are-visual {
+            min-height: 50vh;
+            padding: 60px 40px;
+        }
+
+        .who-we-are-content-area {
+            padding: 80px 40px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .who-we-are-visual {
+            padding: 50px 30px;
+        }
+
+        .who-we-are-content-area {
+            padding: 60px 30px;
+        }
+
+        .who-we-are-content {
+            font-size: 1.05rem;
+        }
+
+        .who-we-are-highlight {
+            font-size: 1.2rem;
+            padding: 25px;
+        }
+    }
+</style>
+
+<section class="who-we-are-section">
+    <div class="who-we-are-wrapper">
+        <div class="who-we-are-visual">
+            <div class="who-we-are-large-text">
+                WHO<br>WE<br>ARE
+            </div>
+        </div>
+        <div class="who-we-are-content-area">
+            <h2 class="who-we-are-title">Our Mission</h2>
+            <div class="who-we-are-content">
+                <p>
+                    Monumental is the private leadership network that supports senior male leaders through the transitions that define careers and lives.
+                </p>
+                <p>
+                    From relationship breakdown to divorce, bereavement, different stages of fatherhood, moving abroad, promotion, redundancy and retirement, these shifts don't just alter circumstances, they reshape identity, often impacting performance and retention.
+                </p>
+                <p class="who-we-are-highlight">
+                    While 86% of male leaders have no trusted network beyond the workplace, Monumental provides a confidential, high-performance environment where executives can navigate change with resilience, accountability, and clarity.
+                </p>
+                <p>
+                    No ego. No posturing.
+                </p>
+                <p>
+                    Just the support required to sustain exceptional leadership and long-term impact.
+                </p>
+                <a href="https://insight.monumental.global/waitlist" class="who-we-are-cta">Join Our Waitlist →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 4: Monumental Values -->
+<!-- ============================================ -->
+<style>
+    .values-section {
+        position: relative;
+        padding: 120px 0;
+        background: #1D1D1D;
+        overflow: hidden;
+    }
+
+    .values-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+    }
+
+    .values-bg::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('https://monumental.global/wp-content/uploads/2025/10/DJI_0514-scaled.jpeg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        opacity: 0.2;
+    }
+
+    .values-container {
+        position: relative;
+        z-index: 1;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 40px;
+    }
+
+    .values-title {
+        font-family: 'Libre Baskerville', serif;
+        font-size: clamp(2rem, 5vw, 4rem);
+        color: #daa520;
+        margin-bottom: 80px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: -2px;
+        line-height: 1.1;
+        text-align: center;
+    }
+
+    .values-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 60px;
+    }
+
+    .value-item {
+        text-align: center;
+    }
+
+    .value-icon {
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(135deg, #daa520 0%, #f4d03f 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 30px;
+        box-shadow: 0 10px 30px rgba(218, 165, 32, 0.4);
+    }
+
+    .value-icon i {
+        font-size: 2.5rem;
+        color: white;
+    }
+
+    .value-name {
+        font-family: 'Libre Baskerville', serif;
+        font-size: 1.8rem;
+        color: #daa520;
+        margin-bottom: 20px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+    }
+
+    .value-description {
+        font-size: 1.1rem;
+        color: rgba(255,255,255,0.9);
+        line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+        .values-section {
+            padding: 80px 0;
+        }
+
+        .values-container {
+            padding: 0 20px;
+        }
+
+        .values-grid {
+            gap: 50px;
+        }
+    }
+</style>
+
+<section class="values-section">
+    <div class="values-bg"></div>
+    <div class="values-container">
+        <h2 class="values-title">Monumental Values</h2>
+        <div class="values-grid">
+            <div class="value-item">
+                <div class="value-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3 class="value-name">Community</h3>
+                <p class="value-description">
+                    Deep friendship. Trusted, likeminded peers supporting one another.
+                </p>
+            </div>
+            <div class="value-item">
+                <div class="value-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3 class="value-name">Connection</h3>
+                <p class="value-description">
+                    The essence of the human experience, a fundamental need for all men.
+                </p>
+            </div>
+            <div class="value-item">
+                <div class="value-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 class="value-name">Accountability</h3>
+                <p class="value-description">
+                    Reinforcing the collective pursuit of growth personally and professionally.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 5: Leadership Team Section Title -->
+<!-- ============================================ -->
+<style>
+    .leadership-intro-section {
+        padding: 100px 0 60px;
+        background: #000;
+        text-align: center;
+    }
+
+    .leader-image-container img {
+        filter: grayscale(1);
+    }
+
+    .leadership-intro-title {
+        font-family: 'Libre Baskerville', serif;
+        font-size: clamp(2rem, 5vw, 4rem);
+        color: #daa520;
+        margin-bottom: 20px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: -2px;
+        line-height: 1.1;
+    }
+
+    @media (max-width: 768px) {
+        .leadership-intro-section {
+            padding: 60px 0 40px;
+        }
+    }
+</style>
+
+<section class="leadership-intro-section">
+    <h2 class="leadership-intro-title">Monumental Leadership</h2>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 6: Pete Hunt - Founder -->
+<!-- ============================================ -->
+<style>
+    .leader-section {
+        padding: 0;
+        background: #000;
+    }
+
+    .leader-wrapper {
+        display: flex;
+        align-items: stretch;
+        min-height: 500px;
+        max-width: 1600px;
+        margin: auto;
+    }
+
+    .leader-wrapper.reversed {
+        flex-direction: row-reverse;
+    }
+
+    .leader-image-container {
+        flex: 1;
+        position: relative;
+        overflow: hidden;
+        min-width: 0;
+    }
+
+    .leader-image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .leader-content-container {
+        flex: 1;
+        padding: 60px 50px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        background: #000;
+        min-width: 0;
+        overflow: visible;
+    }
+
+    .leader-name {
+        font-family: 'Libre Baskerville', serif;
+        font-size: clamp(2rem, 3vw, 3rem);
+        color: #daa520;
+        margin-bottom: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: -2px;
+        line-height: 1.1;
+    }
+
+    .leader-title {
+        font-size: 1.1rem;
+        color: rgba(255,255,255,0.7);
+        margin-bottom: 25px;
+        font-style: italic;
+        line-height: 1.4;
+    }
+
+    .leader-bio {
+        font-size: 1rem;
+        color: white;
+        line-height: 1.8;
+    }
+
+    @media (max-width: 1200px) {
+        .leader-wrapper {
+            min-height: auto;
+        }
+
+        .leader-content-container {
+            padding: 50px 40px;
+        }
+
+        .leader-bio {
+            font-size: 0.95rem;
+        }
+    }
+
+    @media (max-width: 968px) {
+        .leader-wrapper,
+        .leader-wrapper.reversed {
+            flex-direction: column;
+        }
+
+        .leader-image-container {
+            min-height: 400px;
+        }
+
+        .leader-content-container {
+            padding: 50px 40px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .leader-image-container {
+            min-height: 350px;
+        }
+
+        .leader-content-container {
+            padding: 40px 30px;
+        }
+
+        .leader-bio {
+            font-size: 0.95rem;
+        }
+    }
+</style>
+
+<section class="leader-section">
+    <div class="leader-wrapper">
+        <div class="leader-image-container">
+            <img src="https://monumental.global/wp-content/uploads/2024/02/peter-hunt.jpeg" alt="Pete Hunt">
+        </div>
+        <div class="leader-content-container">
+            <h3 class="leader-name">Pete Hunt</h3>
+            <p class="leader-title">Monumental Founder & Host of The Privileged Man Podcast</p>
+            <p class="leader-bio">
+                Pete Hunt began his career in real estate, working with JLL, Knight Frank, CBRE, and Bank of America, where he executed over $500 million in commercial property deals before the age of 30 in London and Hong Kong. He later raised over $16 million for private equity projects in Asia. Despite his success, Pete felt a different calling and, in 2012, began exploring personal development. This journey led him to create Monumental, addressing the significant lack of networks for male business leaders to address their personal development (which impacts their professional lives so heavily). Since then, he has facilitated over 600 meetings, including summits in the UK and Internationally. Pete has been featured in The Sunday Times, The Independent, The Spectator, and The Week. Pete is also a meditation teacher and host of The Privileged Man Podcast, where he has spoken with guests such as Sir Andrew Strauss, Sir Steve Redgrave, Daniel Priestley, Simon Squibb, Kenton Cool and Tim Henman OBE. Pete lives in Seaview on the Isle of Wight with his wife and two daughters.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 7: Alistair Elliott -->
+<!-- ============================================ -->
+<section class="leader-section">
+    <div class="leader-wrapper reversed">
+        <div class="leader-image-container">
+            <img src="https://monumental.global/wp-content/uploads/2025/02/image1-scaled-e1739553168885.jpeg" alt="Alistair Elliott">
+        </div>
+        <div class="leader-content-container">
+            <h3 class="leader-name">Alistair Elliott</h3>
+            <p class="leader-title">Monumental Advisory Board, Ambassador & Former Senior Partner of Knight Frank</p>
+            <p class="leader-bio">
+                Alistair Elliott is the former Senior Partner and Group Chairman of Knight Frank, where he spent over four decades shaping one of the world's most respected real estate firms. Alistair is now Chairman of Grosvenor Property UK & FTSE 100 LondonMetric Property PLC. He is also a Council Member of the Duchy of Cornwall and Lancaster. Alistair is passionate about supporting Monumental bringing with him a sense of wisdom, humility, and purpose.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 8: Levison Wood -->
+<!-- ============================================ -->
+<section class="leader-section">
+    <div class="leader-wrapper">
+        <div class="leader-image-container">
+            <img src="https://monumental.global/wp-content/uploads/2025/05/Levison-Wood.png" alt="Levison Wood">
+        </div>
+        <div class="leader-content-container">
+            <h3 class="leader-name">Levison Wood</h3>
+            <p class="leader-title">Monumental Ambassador & Facilitator, World Renowned Explorer & Bestselling Author</p>
+            <p class="leader-bio">
+                Levison is a world-renowned explorer, bestselling author, and former British Army officer, celebrated for his epic journeys across some of the most remote and challenging landscapes on Earth. His expeditions include walking the length of the Nile, traversing the Himalayas, and circumnavigating the Arabian Peninsula. Levison's adventures have been documented in critically acclaimed television series aired on Channel 4 and Discovery Channel, and his books, such as Walking the Himalayas, have garnered awards like the Edward Stanford Adventure Travel Book of the Year. As a Fellow of the Royal Geographical Society and the Explorers Club, and an ambassador for UNICEF, he brings a wealth of experience and insight.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 9: Dr Phil Hopley -->
+<!-- ============================================ -->
+<section class="leader-section">
+    <div class="leader-wrapper reversed">
+        <div class="leader-image-container">
+            <img src="https://monumental.global/wp-content/uploads/2025/07/FULLRES-matsmithphotography-051-MSP_6938-Edit.jpg-scaled.jpeg">
+        </div>
+        <div class="leader-content-container">
+            <h3 class="leader-name">Dr Phil Hopley</h3>
+            <p class="leader-title">Monumental Ambassador & Facilitator, Sports Psychologist For McLaren F1</p>
+            <p class="leader-bio">
+                Dr. Phil Hopley is a former Wasps rugby international and one of the UK's top performance psychiatrists. Phil is the Founder of Cognacity, a Harley Street Mental Health and Performance Platform. As the sports psychologist behind McLaren Racing's recent resurgence, his expertise has helped shape the mental resilience and sharpness of some of the world's top drivers and teams. Phil brings both clinical depth and lived leadership to Monumental.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 10: Freddie Carr -->
+<!-- ============================================ -->
+<section class="leader-section">
+    <div class="leader-wrapper">
+        <div class="leader-image-container">
+            <img src="https://monumental.global/wp-content/uploads/2025/09/1.png" alt="Freddie Carr">
+        </div>
+        <div class="leader-content-container">
+            <h3 class="leader-name">Freddie Carr</h3>
+            <p class="leader-title">Monumental Ambassador & Facilitator, 6x America's Cup Yachtsman</p>
+            <p class="leader-bio">
+                Freddie Carr is a world-class sailor and six-time America's Cup competitor, representing teams including GBR Challenge, Sweden's Victory Challenge, Luna Rossa, and INEOS Britannia alongside Sir Ben Ainslie. From his early days as a match racing world champion to his role as a key figure in Britain's modern America's Cup efforts, Freddie has become one of the most respected and enduring figures in high-performance sailing.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 11: Sam Pelly -->
+<!-- ============================================ -->
+<section class="leader-section">
+    <div class="leader-wrapper reversed">
+        <div class="leader-image-container">
+            <img src="https://monumental.global/wp-content/uploads/2025/02/A1-240-2.jpg" alt="Sam Pelly">
+        </div>
+        <div class="leader-content-container">
+            <h3 class="leader-name">Sam Pelly</h3>
+            <p class="leader-title">Monumental Leader, Facilitator & Professional Photographer</p>
+            <p class="leader-bio">
+                Before joining Monumental, Sam built a dual career that brought him into rooms and across landscapes few others reach. As the Co-Founder of Legendary Motorcycle Adventures, he led adventures across wild and remote terrain. These journeys were as much about human connection as they were about adrenaline and quickly gained attention for their bold vision and immersive spirit captured through Sam's professional photographer lense. Sam's work led to features in publications including The Financial Times, The Daily Telegraph, Tatler, Vanity Fair, GQ, and Conde Nast Traveller.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 12: Mike Bellhouse -->
+<!-- ============================================ -->
+<section class="leader-section">
+    <div class="leader-wrapper">
+        <div class="leader-image-container">
+            <img src="https://monumental.global/wp-content/uploads/2025/07/MIke-Bellhouse-e1752442083926.jpeg">
+        </div>
+        <div class="leader-content-container">
+            <h3 class="leader-name">Mike Bellhouse</h3>
+            <p class="leader-title">Monumental Leader & Executive Director Jones Lang LaSalle</p>
+            <p class="leader-bio">
+                Mike brings over two decades of leadership, experience, and emotional intelligence to his role as a Leader within Monumental, having built a highly successful 25 year career as a real estate consultant with Jones Lang LaSalle. Mike has led high performing teams and specialised in strategic transactions across Southern Europe. Mike is also a certified life coach, dedicated cricket coach and Non-Executive Director in a London based paddle company.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 13: Ben Bidwell -->
+<!-- ============================================ -->
+<section class="leader-section">
+    <div class="leader-wrapper reversed">
+        <div class="leader-image-container">
+            <img src="https://monumental.global/wp-content/uploads/2025/02/BW_Wall3.jpeg">
+        </div>
+        <div class="leader-content-container">
+            <h3 class="leader-name">Ben Bidwell</h3>
+            <p class="leader-title">Monumental Leader & Human Potential Coach</p>
+            <p class="leader-bio">
+                Ben is a leading Human Potential and Conscious Breathwork Coach. After starting in the corporate world, he transitioned into well-being, specialising in breathwork, NLP, Logotherapy, and Executive Coaching. With over a decade of experience, Ben has worked with high performers and global brands, including HSBC, Deloitte, and Four Seasons Hotels, helping men live with greater authenticity and purpose. Featured in Forbes, GQ, and The Independent, he continues to drive impactful change through coaching and breathwork.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 14: Closing Quote -->
+<!-- ============================================ -->
+<style>
+    .closing-quote-section {
+        position: relative;
+        padding: 150px 20px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 500px;
+        background: #1D1D1D;
+    }
+
+    .closing-quote-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('https://monumental.global/wp-content/uploads/2025/10/MR-98-scaled.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        z-index: 0;
+    }
+
+    .closing-quote-bg::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.75);
+    }
+
+    .closing-quote-container {
+        position: relative;
+        z-index: 1;
+        max-width: 1000px;
+        text-align: center;
+    }
+
+    .closing-quote-text {
+        font-family: 'Libre Baskerville', serif;
+        font-size: clamp(2rem, 4vw, 3rem);
+        color: white;
+        line-height: 1.4;
+        text-transform: uppercase;
+        padding: 0 40px;
+        margin-bottom: 30px;
+    }
+
+    .closing-quote-author {
+        font-size: 1.2rem;
+        color: #daa520;
+        font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+        .closing-quote-section {
+            padding: 100px 20px;
+        }
+
+        .closing-quote-text {
+            padding: 0 20px;
+        }
+    }
+</style>
+
+<section class="closing-quote-section">
+    <div class="closing-quote-bg"></div>
+    <div class="closing-quote-container">
+        <p class="closing-quote-text">
+            The hardest part is taking the jump and joining. For me, this is a decision I will never regret.
+        </p>
+        <p class="closing-quote-author">– Mike</p>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- BLOCK 15: Final CTA -->
+<!-- ============================================ -->
+<style>
+    .about-final-cta-section {
+        padding: 120px 0;
+        background: linear-gradient(135deg, #daa520 0%, #b8941c 100%);
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .about-cta-pattern {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0.1;
+        background-image:
+            repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255,255,255,.1) 35px, rgba(255,255,255,.1) 70px);
+        animation: patternMove 20s linear infinite;
+    }
+
+    @keyframes patternMove {
+        0% {
+            transform: translate(0, 0);
+        }
+        100% {
+            transform: translate(70px, 70px);
+        }
+    }
+
+    .about-cta-content {
+        position: relative;
+        z-index: 2;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .about-cta-title {
+        font-family: 'Libre Baskerville', serif;
+        font-size: clamp(2.5rem, 5vw, 4rem);
+        color: white;
+        margin-bottom: 25px;
+        font-weight: 700;
+    }
+
+    .about-cta-subtitle {
+        font-size: 1.3rem;
+        color: rgba(255,255,255,0.95);
+        margin-bottom: 50px;
+        line-height: 1.8;
+    }
+
+    .about-cta-button {
+        display: inline-block;
+        padding: 18px 50px;
+        background: white;
+        color: #daa520;
+        text-decoration: none;
+        font-family: 'Libre Baskerville', serif;
+        font-size: 1.1rem;
+        font-weight: bold;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        border-radius: 35px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .about-cta-button:hover {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    @media (max-width: 768px) {
+        .about-final-cta-section {
+            padding: 80px 0;
+        }
+
+        .about-cta-subtitle {
+            font-size: 1.1rem;
+        }
+
+        .about-cta-button {
+            padding: 16px 40px;
+            font-size: 1rem;
+        }
+    }
+</style>
+
+<section class="about-final-cta-section">
+    <div class="about-cta-pattern"></div>
+    <div class="about-cta-content">
+        <h2 class="about-cta-title">Find Out More</h2>
+        <p class="about-cta-subtitle">
+            Ready to join a network of leaders who understand the journey? Connect with us to learn how Monumental can support your leadership transformation.
+        </p>
+        <a href="https://insight.monumental.global/waitlist" class="about-cta-button">Discover The Network</a>
+    </div>
+</section>
+
+</body>
+</html>
